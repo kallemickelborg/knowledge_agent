@@ -1,0 +1,3 @@
+agno
+exa_py
+pydantic

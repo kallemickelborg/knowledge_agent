@@ -1,0 +1,11 @@
+interests:
+  - topic: "Interest 1"
+    description: "The user is interested in (interest 1), (interest 2), (interest n) about (topic)."
+    domain: ["arxiv.org", "github.com", "medium.com"]
+filters:
+  exclude_keywords:
+    - "sponsored"
+    - "advertisement"
+  min_relevance_score: 0.3
+context:
+  user_context: "The user is works as a (job title) at (company name). The user lives in (city, country). The user is interested in (interest 1), (interest 2), (interest n). The users goals are (goal 1), (goal 2), (goal n). The user could benefit from (benefit 1), (benefit 2), (benefit n)."

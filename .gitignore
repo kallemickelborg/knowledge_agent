@@ -1,0 +1,16 @@
+## User Config
+user_config.yaml
+.env
+
+## Test Scripts
+test_scripts/
+
+## MacOS
+.DS_Store
+
+## Output
+output/
+
+## Python
+.venv/
+__pycache__/
