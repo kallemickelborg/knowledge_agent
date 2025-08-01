@@ -1,0 +1,68 @@
+[
+  {
+    "title": "Agentic AI: A Self-Study Roadmap - KDnuggets",
+    "url": "https://www.kdnuggets.com/agentic-ai-a-self-study-roadmap",
+    "content": "Contribution opportunities include developing new agent frameworks, creating educational content, building example applications, and participating in community discussions about best practices. Understanding agentic AI requires hands-on experimentation with new techniques and approaches. Building experimental platforms includes creating test environments that enable safe experimentation, implementing evaluation frameworks that assess different agent architectures, and developing benchmark tasks that help compare agent performance. 1. [**Anthropic's Constitutional AI research**](https://www.anthropic.com/research/constitutional-ai-harmlessness-from-ai-feedback) \\- Foundational work on AI alignment and safety through self-improvement without human labels",
+    "source_type": "exa",
+    "relevance_score": 0.3846190273761749,
+    "interest": {
+      "topic": "Agentic AI",
+      "description": "The user is interested in the latest research and development in agentic AI, including but not limited to: frameworks, tools, and techniques for building agentic AI systems. Particularly Python",
+      "domain": [
+        "arxiv.org",
+        "github.com",
+        "medium.com"
+      ],
+      "example_response": null
+    },
+    "domain": [
+      "arxiv.org",
+      "github.com",
+      "medium.com"
+    ]
+  },
+  {
+    "title": "The Definitive Guide to Python-Based AI Agent Frameworks in 2025",
+    "url": "https://medium.com/@Micheal-Lanham/the-definitive-guide-to-python-based-ai-agent-frameworks-in-2025-ed5171c03860",
+    "content": "In just a few short years, AI agents have evolved from experimental curiosities to production-ready systems driving enterprise automation. As large language models (LLMs) continue to advance, developers are increasingly looking to build autonomous AI systems that can reason, plan, and take actions with minimal human supervision.",
+    "source_type": "exa",
+    "relevance_score": 0.38353729248046875,
+    "interest": {
+      "topic": "Agentic AI",
+      "description": "The user is interested in the latest research and development in agentic AI, including but not limited to: frameworks, tools, and techniques for building agentic AI systems. Particularly Python",
+      "domain": [
+        "arxiv.org",
+        "github.com",
+        "medium.com"
+      ],
+      "example_response": null
+    },
+    "domain": [
+      "arxiv.org",
+      "github.com",
+      "medium.com"
+    ]
+  },
+  {
+    "title": "GitHub - supercog-ai/agentic: An opinionated framework for building sophisticated AI Agents",
+    "url": "https://github.com/supercog-ai/agentic",
+    "content": "- A reference implementation of the [agent protocol](https://github.com/supercog-ai/agent-protocol). - An agent runtime built on [Ray](https://github.com/ray-project/ray) - An optional \"batteries included\" set of features to help you get running quickly:  - A set of production-ready [tools](https://github.com/supercog-ai/agentic/tree/main/src/agentic/tools) (extracted from our Supercog product)  - Agentic Chat UI examples in [NextJS](https://github.com/supercog-ai/agentic/tree/main/src/agentic/dashboard) and [Streamlit](https://github.com/supercog-ai/agentic/tree/main/src/agentic/streamlit)",
+    "source_type": "exa",
+    "relevance_score": 0.37983500957489014,
+    "interest": {
+      "topic": "Agentic AI",
+      "description": "The user is interested in the latest research and development in agentic AI, including but not limited to: frameworks, tools, and techniques for building agentic AI systems. Particularly Python",
+      "domain": [
+        "arxiv.org",
+        "github.com",
+        "medium.com"
+      ],
+      "example_response": null
+    },
+    "domain": [
+      "arxiv.org",
+      "github.com",
+      "medium.com"
+    ]
+  }
+]

@@ -3,7 +3,7 @@ import yaml
 import os
 import json
 from pathlib import Path
-from .models import UserConfig, ContentItem, Summary, Trend, NotionPayload, Interest
+from models import UserConfig, ContentItem, Summary, Trend, NotionPayload, Interest
 from exa_py import Exa
 from dotenv import load_dotenv
 from typing import List
@@ -32,9 +32,9 @@ class ExaSearchTool:
         return self.exa.search_and_contents(
             query,
             type="neural",
-            num_results=100,  # TODO: Make this configurable
+            num_results=100,
             highlights=True,  # TODO: Make this configurable
-            include_domains=domain,  # TODO: Make this configurable
+            include_domains=domain,
         ).results
 
 

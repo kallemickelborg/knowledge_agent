@@ -9,7 +9,9 @@ test_scripts/
 .DS_Store
 
 ## Output
-output/
+content_index.json
+filtered_content.json
+summarized_content.json
 
 ## Python
 .venv/

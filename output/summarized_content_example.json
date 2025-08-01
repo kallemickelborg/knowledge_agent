@@ -1,0 +1,23 @@
+[
+  {
+    "topic": "Agentic AI",
+    "title": "Agentic AI: A Self-Study Roadmap - KDnuggets",
+    "url": "https://www.kdnuggets.com/agentic-ai-a-self-study-roadmap",
+    "summary": "This article is highly relevant for an AI Engineer, as it discusses the transformative shift from reactive to agentic AI, emphasizing the potential for autonomous systems to enhance decision-making and workflow management. The structured roadmap for developing agentic AI expertise aligns with the growing trend of integrating advanced technologies in companies. Understanding the practical applications, foundational skills, and ethical considerations of agentic systems will aid in advising clients on AI implementation strategies, fostering efficiency, and driving innovation within organizations. The insights can directly influence project outcomes and client value.",
+    "relevance_score": 0.3846190273761749
+  },
+  {
+    "topic": "Agentic AI",
+    "title": "The Definitive Guide to Python-Based AI Agent Frameworks in 2025",
+    "url": "https://medium.com/@Micheal-Lanham/the-definitive-guide-to-python-based-ai-agent-frameworks-in-2025-ed5171c03860",
+    "summary": "The article is highly relevant for an AI Engineer as it provides a comprehensive overview of emerging Python-based AI agent frameworks crucial for enterprise automation. Understanding these frameworks aids in advising clients on technology integration and optimizing processes. The guide\u2019s breakdown of different platforms equips AI Engineers with knowledge to recommend tailored solutions, enhancing value delivery in client engagements. Additionally, insight into the evolving landscape of AI tools enables strategic foresight in addressing organizational challenges with automation, positioning the AI Engineer as an informed expert in leveraging cutting-edge technologies for business transformation.",
+    "relevance_score": 0.38353729248046875
+  },
+  {
+    "topic": "Agentic AI",
+    "title": "GitHub - supercog-ai/agentic: An opinionated framework for building sophisticated AI Agents",
+    "url": "https://github.com/supercog-ai/agentic",
+    "summary": "The article on Agentic is particularly relevant for an AI Engineer focused on AI implementation. It offers a robust framework for creating autonomous AI agents, detailing key features such as lightweight design, production-ready tools, and straightforward integration with existing systems. The article emphasizes ease of use, flexibility, and built-in monitoring, enabling efficient development and deployment of AI solutions. As AI Engineers often assist in integrating AI technologies into business processes, understanding Agentic's capabilities can help in advising clients on streamlined, effective solutions that leverage AI for enhanced operational efficiency.",
+    "relevance_score": 0.37983500957489014
+  }
+]

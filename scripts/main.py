@@ -1,4 +1,4 @@
-from .agent import KnowledgeAgent
+from agent import KnowledgeAgent
 import json
 import argparse
 

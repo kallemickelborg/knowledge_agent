@@ -1,11 +1,19 @@
 interests:
-  - topic: "Interest 1"
-    description: "The user is interested in (interest 1), (interest 2), (interest n) about (topic)."
+  - topic: "Agentic AI"
+    description: "The user is interested in the latest research and development in agentic AI, including but not limited to: frameworks, tools, and techniques for building agentic AI systems. Particularly Python"
     domain: ["arxiv.org", "github.com", "medium.com"]
+  # - topic: "Interest 2"
+  #   description: "The user is interested in (interest 2)."
+  #   domain: ["example.com", "example.org"]
+  #   example_response: "This article is relevant because it discusses (reason why it is relevant)."
+  # - topic: "Interest 3"
+  #   description: "The user is interested in (interest 3)."
+  #   domain: ["example.com", "example.org"]
+  #   example_response: "This article is relevant because it discusses (reason why it is relevant)."
 filters:
   exclude_keywords:
     - "sponsored"
     - "advertisement"
   min_relevance_score: 0.3
 context:
-  user_context: "The user is works as a (job title) at (company name). The user lives in (city, country). The user is interested in (interest 1), (interest 2), (interest n). The users goals are (goal 1), (goal 2), (goal n). The user could benefit from (benefit 1), (benefit 2), (benefit n)."
+  user_context: "The user is an AI Engineer aiming to progress their career and be on top of their field."
