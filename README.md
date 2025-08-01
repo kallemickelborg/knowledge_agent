@@ -69,11 +69,10 @@ The user's interests are defined as a list of topics, each with a description an
 
 ### Execution
 ```sh
-python main.py
+python scripts/main.py
 ```
 
 ### CLI Arguments
-
 - `--no-domain`: Ignore domain filtering and search all sources
 - `--limit <number>`: Limit the number of articles processed (for testing)
 
