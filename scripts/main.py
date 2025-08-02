@@ -1,6 +1,7 @@
 from agent import KnowledgeAgent
 import json
 import argparse
+from datetime import datetime, timedelta
 
 
 def to_serializable(obj):
@@ -29,10 +30,34 @@ def main():
         default=None,
         help="Limit the number of articles processed (for testing)",
     )
+    parser.add_argument(
+        "--weekly",
+        action="store_true",
+        help="Filter results to only include articles published in the last 7 days",
+    )
+    parser.add_argument(
+        "--daily",
+        action="store_true",
+        help="Filter results to only include articles published in the last 24 hours",
+    )
     args = parser.parse_args()
 
+    if args.weekly and args.daily:
+        parser.error("--weekly and --daily cannot be used together")
+
+    start_published_date = None
+    if args.weekly:
+        start_published_date = (datetime.now() - timedelta(days=7)).isoformat()
+        print(f"[DEBUG] Filtering to articles published after: {start_published_date}")
+    elif args.daily:
+        start_published_date = (datetime.now() - timedelta(days=1)).isoformat()
+        print(f"[DEBUG] Filtering to articles published after: {start_published_date}")
+
     agent = KnowledgeAgent()
-    agent.collect_and_ingest(use_domains=not args.no_domain)
+    agent.collect_and_ingest(
+        use_domains=not args.no_domain,
+        start_published_date=start_published_date
+    )
     print("Raw content count:", len(agent.raw_content))
     if agent.raw_content:
         print("Sample raw titles:", [item.title for item in agent.raw_content[:3]])

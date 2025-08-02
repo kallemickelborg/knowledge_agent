@@ -77,8 +77,8 @@ python scripts/main.py
 - `--limit <number>`: Limit the number of articles processed (for testing)
 
 ## To-dos
-- [ ] Add Exa search query to include daily or weekly results
-- [ ] Add arguments for filtering by date
+- [x] Add Exa search query to include daily or weekly results (Added 02/08/2025)
+- [x] Add arguments for filtering by date (Added 02/08/2025)
 - [ ] Add arguments for verbose logging
 - [ ] Add documentation for Pydantic models
 - [ ] Add options to ExaSearchTool to make it more configurable

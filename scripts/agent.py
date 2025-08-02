@@ -6,7 +6,7 @@ from pathlib import Path
 from models import UserConfig, ContentItem, Summary, Trend, NotionPayload, Interest
 from exa_py import Exa
 from dotenv import load_dotenv
-from typing import List
+from typing import List, Optional
 
 load_dotenv()
 INDEX_PATH = Path("output/content_index.json")
@@ -28,14 +28,21 @@ class ExaSearchTool:
     def __init__(self):
         self.exa = Exa(os.getenv("EXA_API_KEY"))
 
-    def search(self, query: str, domain: List[str]):
-        return self.exa.search_and_contents(
-            query,
-            type="neural",
-            num_results=100,
-            highlights=True,  # TODO: Make this configurable
-            include_domains=domain,
-        ).results
+    def search(self, query: str, domain: Optional[List[str]] = None, start_published_date: Optional[str] = None):
+        search_params = {
+            "query": query,
+            "type": "neural",
+            "num_results": 100,
+            "highlights": True,  # TODO: Make this configurable
+        }
+
+        if domain:
+            search_params["include_domains"] = domain
+
+        if start_published_date:
+            search_params["start_published_date"] = start_published_date
+
+        return self.exa.search_and_contents(**search_params).results
 
 
 class KnowledgeAgent:
@@ -53,13 +60,13 @@ class KnowledgeAgent:
             data = yaml.safe_load(f)
         return UserConfig(**data)
 
-    def collect_and_ingest(self, use_domains=True):
+    def collect_and_ingest(self, use_domains=True, start_published_date: Optional[str] = None):
         tool = ExaSearchTool()
         total_before = len(self.raw_content)
         for interest in self.config.interests:
             query = f"{interest.topic}: {interest.description}"
             domains = interest.domain if use_domains else None
-            results = tool.search(query, domains)
+            results = tool.search(query, domains, start_published_date)
             count = 0
             for r in results:
                 if r.url in self.seen_urls:
